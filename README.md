@@ -2,7 +2,9 @@
 
 [![tests](https://github.com/7524yash7524/resume-jd-matcher/actions/workflows/tests.yml/badge.svg)](https://github.com/7524yash7524/resume-jd-matcher/actions/workflows/tests.yml)
 
-https://resume-jd-matcher-elcdj8mtm7vyvqf5y3rxx5.streamlit.app/
+**Live app:** [resume-jd-matcher.streamlit.app](https://resume-jd-matcher-elcdj8mtm7vyvqf5y3rxx5.streamlit.app/)
+
+*The free app sleeps when nobody has used it for a while. If you see a wake-up screen, click the button and give it about 30 seconds.*
 
 
 A small Streamlit app that checks how well a resume fits a job description (JD).
