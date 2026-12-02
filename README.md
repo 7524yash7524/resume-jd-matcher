@@ -1,5 +1,7 @@
 # Resume–JD Match Checker
 
+[![tests](https://github.com/7524yash7524/resume-jd-matcher/actions/workflows/tests.yml/badge.svg)](https://github.com/7524yash7524/resume-jd-matcher/actions/workflows/tests.yml)
+
 https://resume-jd-matcher-elcdj8mtm7vyvqf5y3rxx5.streamlit.app/
 
 
